@@ -1,0 +1,15 @@
+name: LGBTDragoons
+version: '${project.version}'
+main: com.SheriffAnya.LGBTDragoons.LGBTDragoonsPlugin
+api-version: '1.21'
+author: SheriffAnya
+description: Перекрашивает драконов Края в радужных и переименовывает их в "ЛГБТ Дракон"
+commands:
+  lgbtdragoons:
+    description: Управление плагином LGBTDragoons
+    usage: /<command> reload
+    permission: lgbtdragoons.admin
+permissions:
+  lgbtdragoons.admin:
+    description: Доступ к командам администрирования плагина
+    default: op
