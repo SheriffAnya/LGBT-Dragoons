@@ -3,14 +3,8 @@
 # Текст, которым будет назван каждый Enderdragon
 dragon-name: "&dЛГБТ &6Д&eр&aа&bк&5о&dн"
 
-# Встроенный HTTP-сервер, который раздаёт resourcepack.zip игрокам.
-resource-pack:
-  enabled: true
-  # Порт, на котором плагин поднимет HTTP-сервер для раздачи ресурспака.
-  port: 25566
-  # Публичный адрес/домен сервера, который увидят клиенты игроков.
-  # Если оставить пустым, плагин попытается определить его сам через
-  # Bukkit.getIp() / server.properties (может не сработать за NAT!).
-  public-host: ""
-  # Что делать, если игрок отклоняет ресурспак: none / kick
-  on-decline: "none"
+# Ресурспак с радужной текстурой дракона в этом плагине НЕ раздаётся.
+# Соберите resourcepack.zip (см. README) и пропишите его в server.properties:
+#   resource-pack=<URL до resourcepack.zip>
+#   resource-pack-sha1=<SHA-1 файла>
+#   require-resource-pack=true

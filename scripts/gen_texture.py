@@ -10,7 +10,7 @@ from PIL import Image
 
 SIZE = 256
 
-img = Image.new("RGB", (SIZE, SIZE))
+img = Image.new("RGBA", (SIZE, SIZE))
 pixels = img.load()
 
 for y in range(SIZE):
@@ -18,7 +18,7 @@ for y in range(SIZE):
         # diagonal hue sweep for a smooth rainbow across the whole skin
         hue = ((x + y) / (SIZE * 2)) % 1.0
         r, g, b = colorsys.hsv_to_rgb(hue, 0.85, 1.0)
-        pixels[x, y] = (int(r * 255), int(g * 255), int(b * 255))
+        pixels[x, y] = (int(r * 255), int(g * 255), int(b * 255), 255)
 
 out_path = "resourcepack/assets/minecraft/textures/entity/enderdragon/enderdragon.png"
 img.save(out_path)
