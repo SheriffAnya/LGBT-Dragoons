@@ -19,17 +19,22 @@
 ## Только ресурспак, без плагина
 
 Если переименование дракона не нужно, а нужна только радужная текстура —
-плагин вообще не обязателен. Скачайте `resourcepack.zip` из
-[Releases](https://github.com/SheriffAnya/LGBT-Dragoons/releases) и
-пропишите его в `server.properties` вашего сервера (любого — Paper, Spigot,
-Vanilla), как описано в разделе «Установка», просто пропустив шаг с
-`LGBTDragoons-*.jar`.
+плагин вообще не обязателен. Готовый файл лежит прямо в этом репозитории на
+GitHub (публичном), самому хостить и заливать его куда-либо не нужно —
+просто используйте готовую ссылку ниже в `server.properties` вашего сервера
+(любого — Paper, Spigot, Vanilla), как описано в разделе «Установка», просто
+пропустив шаг с `LGBTDragoons-*.jar`.
 
 ## Ссылка на resourcepack.zip
 
-Готовый `resourcepack.zip` лежит в Releases этого репозитория:
-[github.com/SheriffAnya/LGBT-Dragoons/releases](https://github.com/SheriffAnya/LGBT-Dragoons/releases) —
-берите прямую ссылку на файл из последнего релиза.
+Прямая ссылка на последний релиз (готова к использованию как есть в
+`resource-pack=` в `server.properties`):
+
+```
+https://github.com/SheriffAnya/LGBT-Dragoons/releases/latest/download/resourcepack.zip
+```
+
+Все версии — в [Releases](https://github.com/SheriffAnya/LGBT-Dragoons/releases).
 
 Либо хостите сами: соберите проект (`mvn package`) — файл появится в
 `target/resourcepack.zip`, залейте его на любой хостинг, отдающий статику
